@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #212121;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: serif;
+}
+
+.btn-styles {
+  padding: 10px 20px;
+  color: #f0f0f0;
+  border-radius: 20px;
+  border: none;
+  background-color: #0D7377;
+}
+
+#book-list {
+  background-color: #0D7377;
+  padding: 100px;
+}
+
+
+.inner-div {
+    background-color: #323232;
+    color: white;
+    margin-bottom: 20px;
+    padding: 30px;
+    border-radius: 20px;
+}
